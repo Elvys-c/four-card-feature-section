@@ -9,7 +9,6 @@ This is a solution to the [Four card feature section challenge on Frontend Mento
   - [Screenshot](#screenshot)
   - [Links](#links)
 - [My process](#my-process)
-  - [Built with](#built-with)
   - [What I learned](#what-i-learned)
   - [Continued development](#continued-development)
 - [Author](#author)
@@ -29,10 +28,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
-
-## My process
+- Solution URL: [https://github.com/Elvys-c/four-card-feature-section](https://github.com/Elvys-c/four-card-feature-section)
+- Live Site URL: [https://elvys-c.github.io/four-card-feature-section/](https://elvys-c.github.io/four-card-feature-section/)
 
 ### Built with
 
