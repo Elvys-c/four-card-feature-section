@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap');
+
+:root {
+    --primary-red: hsl(0, 78%, 62%);
+    --primary-cyan: hsl(180, 62%, 55%);
+    --primary-orange: hsl(34, 97%, 64%);
+    --primary-blue: hsl(212, 86%, 64%);
+
+    --neutral-Grey-500: hsl(234, 12%, 34%);
+    --neutral-Grey-400: hsl(212, 6%, 44%);
+    --neutral-White: hsl(0, 0%, 100%);
+
+    --max-width: 1440px;
+    --min-width: 375px;
+    --card-height: 250px;
+    --card-width: 350px;
+}
+
+* {
+    background-color: var(--neutral-White);
+}
+
+body {
+    font-family: 'Poppins';
+    color: var(--neutral-Grey-400);
+    max-width: var(--max-width);
+    font-size: 15px;
+}
+
+.container {
+    display: grid;
+    width: 1200px;
+    margin: 0 auto;
+    gap: 1rem;
+}
+
+.header, .main, .footer {
+    margin: 0 auto;
+}
+
+.header {
+    display: grid;
+    gap: 1rem;
+    width: 540px;
+    height: 160px;
+    text-align: center;
+    font-weight: 400;
+}
+
+.header > h1 {
+    color: var(--neutral-Grey-500);
+    font-weight: 600;
+}
+
+.pre-title {
+    font-weight: 200;
+    display: inline;
+}
+
+.main {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1rem;
+}
+
+.column-1, .column-2, .column-3 {
+    width: 360px;
+    height: calc((2 * var(--card-height)) + 50px);
+    align-content: center;
+    gap: 1rem;
+align-content: center;
+}
+
+.column-2 {
+    display: grid;
+    gap: 2rem;
+}
+
+.card {
+    border-radius: 5px;
+    padding: 2rem;
+    width: var(--card-width);
+    height: var(--card-height);
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 1px, rgba(0, 0, 0, 0.07) 0px 2px 2px, rgba(0, 0, 0, 0.07) 0px 4px 4px, rgba(0, 0, 0, 0.07) 0px 8px 8px, rgba(0, 0, 0, 0.07) 0px 16px 16px;
+    position: relative;
+    margin: 0 auto;
+}
+
+.card  p {
+    margin-top: 0.5rem;
+}
+
+.card-supervisor {
+    border-top: 4px solid var(--primary-cyan);
+}
+
+.card-team-builder {
+    border-top: 4px solid var(--primary-red);
+}
+
+.card-karma {
+    border-top: 4px solid var(--primary-orange);
+}
+
+.card-calculator {
+    border-top: 4px solid var(--primary-blue);
+}
+
+.card-image {
+    position: absolute;
+    bottom: 2rem;
+    right: 2rem;
+}
+.attribution { font-size: 11px; text-align: center; }
+.attribution a { color: hsl(228, 45%, 44%); }
+
+@media (max-width: 375px) {
+
+    body {
+        max-width: 375px;
+    }
+    .container{
+        max-width: 375px;
+    }
+
+    .header {
+        width: 360px;
+        height: 20  0px;
+        font-size: 0.8rem;
+    }
+
+    .main {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .card {
+        width: 315px;
+    }
+
+    .column-1, .column-2, .column-3 {
+        align-content: center;
+    }
+
+    .column-1 {
+        height: calc(var(--card-height) + 50px);
+    }
+    
+    .column-2 {
+        height: calc(var(--card-height) * 2 + 50px);
+        gap: 3rem;
+    }
+    
+    .column-3 {
+        height: calc(var(--card-height) + 50px);
+    }
+}
+
